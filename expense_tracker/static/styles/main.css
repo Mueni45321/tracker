@@ -1,0 +1,52 @@
+:root {
+            --dark-brown: #2B1B14;
+            --brown: #432D23;
+            --medium-brown: #76513B;
+            --caramel: #A87955;
+            --beige: #E9DCCB;
+            --light-beige: #F5EFE6;
+            --cream: #FFFDF9;
+        }
+
+        body {
+            background: var(--light-beige);
+            color: var(--brown);
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: var(--dark-brown);
+        }
+
+        .navbar-brand,
+        .navbar .nav-link {
+            color: white !important;
+        }
+
+        .navbar .nav-link:hover {
+            color: var(--beige) !important;
+        }
+
+        .btn-brown {
+            background: var(--brown);
+            color: white;
+            border: none;
+        }
+
+        .btn-brown:hover {
+            background: var(--medium-brown);
+            color: white;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        .custom-card {
+            background: var(--cream);
+            border: none;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(43, 27, 20, 0.06);
+        }
