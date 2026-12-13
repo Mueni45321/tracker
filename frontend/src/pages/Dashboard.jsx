@@ -35,14 +35,7 @@ export default function Dashboard({
   const sortedCategories = Object.entries(categoryTotals).sort((a, b) => b[1] - a[1]);
   const topCategory = sortedCategories.length > 0 ? sortedCategories[0] : null;
 
-  let motivationMessage =
-    'Log your first income entry so Citracker can calculate your savings target!';
-  if (inc > 0 && savedBelowTarget) {
-    const diff = target - saved;
-    motivationMessage = `Heads up! This month you saved KES ${diff.toLocaleString()} lower than your ${savingsRule} target. Try trimming small daily wants to catch up!`;
-  } else if (inc > 0) {
-    motivationMessage = `Awesome discipline! You met your ${savingsRule} savings target of KES ${target.toLocaleString()}!`;
-  }
+
 
   return (
     <div>
@@ -51,7 +44,7 @@ export default function Dashboard({
         <div>
           <h2 className="fw-bold mb-0">Dashboard</h2>
           <p className="text-muted small mb-0">
-            Welcome back, <strong>{user?.username || 'User'}</strong> — live KES financial overview
+            Welcome back, <strong>{user?.username || 'User'}</strong>
           </p>
         </div>
         <div className="d-flex gap-2">
@@ -75,12 +68,8 @@ export default function Dashboard({
           savedBelowTarget && inc > 0 ? 'alert-warning' : 'alert-success'
         } border-0 shadow-sm d-flex justify-content-between align-items-center mb-4`}
       >
-        <div>
-          <strong>Motivation Coach ({savingsRule}):</strong> {motivationMessage}
-        </div>
-        <Link to="/savings" className="btn btn-sm btn-dark ms-3">
-          Adjust Rule
-        </Link>
+        
+        
       </div>
 
       {/* 4 KPI Cards */}
